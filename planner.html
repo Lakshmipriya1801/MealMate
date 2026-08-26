@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>MealMate | Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="planner-page-bg">
+
+
+    <!-- Navigation -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            🍽️ Meal<span>Mate</span>
+        </div>
+
+        <div class="nav-links">
+
+            <a href="index.html">Home</a>
+
+            <a href="planner.html">Planner</a>
+
+            <a href="meal-plan.html">My Plan</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- Planner -->
+
+    <main class="planner-page">
+
+        <div class="page-heading">
+
+            <p class="small-title">
+                STEP 01
+            </p>
+
+            <h1>
+                Let's create your perfect meal plan.
+            </h1>
+
+            <p>
+                Tell us a little about your food habits.
+            </p>
+
+        </div>
+
+
+        <div class="planner-box">
+
+
+            <!-- Four fields -->
+
+            <div class="form-row">
+
+
+                <div class="form-group">
+
+                    <label>
+                        Food Preference
+                    </label>
+
+                    <select id="foodType">
+
+                        <option value="Vegetarian">
+                            🥗 Vegetarian
+                        </option>
+
+                        <option value="Non-Vegetarian">
+                            🍗 Non-Vegetarian
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Favourite Cuisine
+                    </label>
+
+                    <select id="cuisine">
+
+                        <option value="South Indian">
+                            South Indian
+                        </option>
+
+                        <option value="North Indian">
+                            North Indian
+                        </option>
+
+                        <option value="Chinese">
+                            Chinese
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Daily Budget
+                    </label>
+
+                    <select id="budget">
+
+                        <option value="100">
+                            Below ₹100
+                        </option>
+
+                        <option value="200">
+                            ₹100 – ₹200
+                        </option>
+
+                        <option value="300">
+                            ₹200 – ₹300
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>
+                        Cooking Time
+                    </label>
+
+                    <select id="time">
+
+                        <option value="15">
+                            Under 15 min
+                        </option>
+
+                        <option value="30">
+                            Under 30 min
+                        </option>
+
+                        <option value="60">
+                            Under 60 min
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+
+            <!-- Ingredients -->
+
+            <div class="ingredients-section">
+
+                <label>
+                    Ingredients You Have
+                </label>
+
+                <div class="ingredient-grid">
+
+
+                    <label class="check">
+
+                        <input type="checkbox">
+
+                        <span>🍚 Rice</span>
+
+                    </label>
+
+
+                    <label class="check">
+
+                        <input type="checkbox">
+
+                        <span>🍅 Tomato</span>
+
+                    </label>
+
+
+                    <label class="check">
+
+                        <input type="checkbox">
+
+                        <span>🧅 Onion</span>
+
+                    </label>
+
+
+                    <label class="check">
+
+                        <input type="checkbox">
+
+                        <span>🥔 Potato</span>
+
+                    </label>
+
+
+                    <label class="check">
+
+                        <input type="checkbox">
+
+                        <span>🫘 Dal</span>
+
+                    </label>
+
+
+                    <label class="check">
+
+                        <input type="checkbox">
+
+                        <span>🧀 Paneer</span>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <button
+                class="main-button full-button"
+                onclick="generatePlan()">
+
+                Generate My Plan →
+
+            </button>
+
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            MealMate — Your simple meal planning companion.
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
